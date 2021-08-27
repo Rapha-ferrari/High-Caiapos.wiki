@@ -1,0 +1,3 @@
+ACR Project é um projeto de aluguel de carros Elétricos em toda região do Brasil. 
+Nós funcionamos via app, onde o consumidor escolhe o carro (modelo, marca, etc), o horário que irá buscar e quanto tempo irá utilizar.
+Dessa forma, via bluetooth, o consumidor se aproxima do carro, aciona o bluetooth do celular e destranca o carro pronto para uso. Cuidando apenas da limpeza e carregamento caso a bateria acabe.
