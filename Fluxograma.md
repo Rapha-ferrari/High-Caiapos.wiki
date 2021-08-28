@@ -1,1 +1,1 @@
-[Fluxograma](https://imgur.com/Vn59K5o)
+![](https://imgur.com/Vn59K5o)
