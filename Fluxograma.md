@@ -1,1 +1,1 @@
-![]([[https://github.com/Rapha-Ferrari/A.C.R.-Project/blob/main/img/imgur.com/Vn59K5o|alt=Fluxograma]])
+[cu]([[https://github.com/Rapha-Ferrari/A.C.R.-Project/blob/main/img/imgur.com/Vn59K5o|alt=Fluxograma]])
